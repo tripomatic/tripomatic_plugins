@@ -16,6 +16,7 @@ description: >-
    - Weather: say whether it is a `forecast` or `typical` for the month. Typical is not a prediction.
    - Holidays and events that could change opening hours or crowds. Check `get_place` for opening hours where it matters.
    - Alerts: give each one's dates and source, and don't add to or soften what it says. If a part of the conditions is unavailable, the result leaves it out with a note: say so rather than implying there is nothing to report.
+   - If asked about bookings, budget, packing or travellers, add `sections` to `get_trip` (`bookings`, `costs`, `packing`, `people`). Report what is booked and what is still open, and the costs as the server states them (they are estimates where marked). Don't invent figures.
    - Gaps worth a look: a night without accommodation, or a tight connection judged from the `legs` minutes.
 4. **Don't change anything.** Offer changes and make them only if asked. Give the trip's `url`.
 
